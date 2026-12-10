@@ -79,7 +79,7 @@ $ nm -C ./chal | grep -E ' (buf|v|flag)$'
 
 材料が揃ったので, payloadを構築していく.
 
-payloadには `0x10` のpaddingと, `flag` アドレス(little-endian)を含めれば良い.
+payloadには `0x10` サイズのpaddingと, `flag` アドレス(little-endian)を含めれば良い.
 
 実際のpayloadのバイト列は以下のようになる.
 
