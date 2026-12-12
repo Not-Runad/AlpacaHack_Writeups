@@ -4,7 +4,7 @@
 # 1. Abstract
 - `std::cin >> buf` でのBOFによる `v` の書き換え.
 - `std::cout << v.data()` は `v.data()` が返す `_M_start` が指す文字列を出力する.
-- BOFによって `v.data()` が返す `_M_start` をBOFによって `flag` を指すように書き換えることで `flag.txt` を出力させる.
+- BOFによって `v.data()` が返す `_M_start` を `flag` を指すように書き換えることで `flag.txt` を出力させる.
 
 OneLiner:
 ```sh
